@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="nexora-level1" name="Nexora Level 1 DFD">
+    <mxGraphModel dx="1775" dy="992" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#172554;" value="NEXORA — LEVEL 1 DATA FLOW DIAGRAM" vertex="1">
+          <mxGeometry height="55" width="1450" x="280" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#475569;" value="Smart Home System | Main processes, external entities, data stores, and labeled flows" vertex="1">
+          <mxGeometry height="35" width="1350" x="330" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5F2;strokeColor=#168477;strokeWidth=2;fontColor=#123B3A;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="ADMIN" vertex="1">
+          <mxGeometry height="90" width="200" x="80" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="homeowner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5F2;strokeColor=#168477;strokeWidth=2;fontColor=#123B3A;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="HOMEOWNER" vertex="1">
+          <mxGeometry height="90" width="200" x="80" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="family" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5F2;strokeColor=#168477;strokeWidth=2;fontColor=#123B3A;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="FAMILY MEMBER" vertex="1">
+          <mxGeometry height="90" width="200" x="80" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="KUFAiWBUV-BZDSr9aKTz-1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="admin" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EAF0FF;strokeColor=#3659A8;strokeWidth=2;fontColor=#15264D;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="1.0\nAuthenticate User\n&amp; Manage Roles" vertex="1">
+          <mxGeometry height="105" width="245" x="390" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EAF0FF;strokeColor=#3659A8;strokeWidth=2;fontColor=#15264D;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="2.0\nManage Smart&lt;br&gt;&lt;br&gt;&amp;nbsp;Devices" vertex="1">
+          <mxGeometry height="105" width="245" x="690" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EAF0FF;strokeColor=#3659A8;strokeWidth=2;fontColor=#15264D;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="3.0\nProcess Control&lt;br&gt;&lt;br&gt;&amp;nbsp;Requests" vertex="1">
+          <mxGeometry height="105" width="255" x="990" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EAF0FF;strokeColor=#3659A8;strokeWidth=2;fontColor=#15264D;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="4.0\nManage Automation\n&amp;amp; Smart &lt;br&gt;&lt;br&gt;&lt;br&gt;Modes" vertex="1">
+          <mxGeometry height="105" width="260" x="1300" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EAF0FF;strokeColor=#3659A8;strokeWidth=2;fontColor=#15264D;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="5.0\nGenerate Alerts\n&amp; System Logs" vertex="1">
+          <mxGeometry height="105" width="260" x="1620" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#C98219;strokeWidth=2;fontColor=#57340B;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;left=1;right=1;top=0;bottom=0;" value="D1  USERS &amp; ROLES" vertex="1">
+          <mxGeometry height="75" width="245" x="390" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#C98219;strokeWidth=2;fontColor=#57340B;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;left=1;right=1;top=0;bottom=0;" value="D2  DEVICE RECORDS" vertex="1">
+          <mxGeometry height="75" width="245" x="690" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#C98219;strokeWidth=2;fontColor=#57340B;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;left=1;right=1;top=0;bottom=0;" value="D3  AUTOMATION &amp; MODES" vertex="1">
+          <mxGeometry height="75" width="300" x="1120" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#C98219;strokeWidth=2;fontColor=#57340B;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;left=1;right=1;top=0;bottom=0;" value="D4  ALERTS &amp; LOGS" vertex="1">
+          <mxGeometry height="75" width="300" x="1570" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p1" value="Login details / role changes">
+          <mxGeometry relative="1" x="-0.2" y="57" as="geometry">
+            <mxPoint x="-12" y="-35" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="admin" value="Login result / user report">
+          <mxGeometry relative="1" x="-0.2" y="28" as="geometry">
+            <mxPoint x="23" y="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="homeowner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p2" value="Device setup / edit request">
+          <mxGeometry relative="1" x="-0.9204" y="105" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="homeowner" value="Device list / status">
+          <mxGeometry relative="1" x="0.4826" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="homeowner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p3" value="Device control request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="homeowner" value="Control result / device status">
+          <mxGeometry relative="1" x="0.1873" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="635" y="382.5" />
+              <mxPoint x="635" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="family" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p3" value="Allowed control request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="family" value="Alerts / notifications">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p3" value="Device details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p3" value="Active rules / mode actions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="d1" value="User / role records">
+          <mxGeometry relative="1" x="-0.3091" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p1" value="Stored user / role data">
+          <mxGeometry relative="1" x="-0.4182" y="-57" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="d2" value="Device updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p2" value="Device records">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="d3" value="Automation / mode settings">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="d3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p4" value="Saved rules / modes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="d4" value="Alert / log records">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="d4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=17;fontStyle=1;labelBackgroundColor=#FFFFFF;strokeWidth=2;" target="p5" value="Stored alerts / logs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

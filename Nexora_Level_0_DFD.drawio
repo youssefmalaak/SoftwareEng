@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="nexora-level-0" name="Nexora Level 0 DFD">
+    <mxGraphModel dx="1397" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1123" pageHeight="794" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#16324F;" value="NEXORA&#xa;Level 0 Data Flow Diagram (Context Diagram)" vertex="1">
+          <mxGeometry height="65" width="523" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F7D6D;strokeWidth=2;fontColor=#16324F;fontSize=14;" value="&lt;b&gt;Admin&lt;/b&gt;&lt;br&gt;System administration" vertex="1">
+          <mxGeometry height="75" width="190" x="55" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="homeowner" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F7D6D;strokeWidth=2;fontColor=#16324F;fontSize=14;" value="&lt;b&gt;Homeowner&lt;/b&gt;&lt;br&gt;Full home control" vertex="1">
+          <mxGeometry height="75" width="190" x="878" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="family" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F7D6D;strokeWidth=2;fontColor=#16324F;fontSize=14;" value="&lt;b&gt;Family Member&lt;/b&gt;&lt;br&gt;Limited permissions" vertex="1">
+          <mxGeometry height="75" width="190" x="466" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="process" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3F8;strokeColor=#2F6690;strokeWidth=3;fontColor=#16324F;fontSize=15;" value="&lt;b&gt;0&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Nexora Smart Home System&lt;/b&gt;&lt;/font&gt;&lt;br&gt;Web-based home automation &amp;amp; monitoring" vertex="1">
+          <mxGeometry height="125" width="281" x="421" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="home_in" edge="1" parent="1" source="homeowner" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F6690;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=light-dark(#000000, #919ea7);labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.35;entryX=1;entryY=0.2;" target="process" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Login; device commands; automation rules; mode selection; monitoring requests&lt;/b&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.9876" y="-85" as="geometry">
+            <mxPoint x="72" y="40" as="offset" />
+            <Array as="points">
+              <mxPoint x="808" y="375" />
+              <mxPoint x="808" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="home_out" edge="1" parent="1" source="process" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F7D6D;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.8;entryX=1;entryY=0.8;" target="homeowner" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Login result; device status; energy reports; alerts; activity history; What-If preview&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry relative="1" x="0.4346" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="808" y="425" />
+              <mxPoint x="808" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="family_in" edge="1" parent="1" source="family" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F6690;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=light-dark(#000000, #919ea7);labelBackgroundColor=#FFFFFF;exitX=0.3;exitY=0;entryX=0.3;entryY=1;" target="process" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Login; permitted device commands; status and mode requests&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry relative="1" x="0.2608" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="523" y="570" />
+              <mxPoint x="505" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="family_out" edge="1" parent="1" source="process" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F7D6D;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.7;exitY=1;entryX=0.7;entryY=1;" target="family" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Access result; permitted device status; action results; notifications&lt;/b&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.094" y="154" as="geometry">
+            <mxPoint x="152" y="-134" as="offset" />
+            <Array as="points">
+              <mxPoint x="610" y="570" />
+              <mxPoint x="627" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8e-BX3Vytwpzsjvabv7P-1" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="245" y="370" as="sourcePoint" />
+            <mxPoint x="410" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8e-BX3Vytwpzsjvabv7P-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#000000;" value="&lt;span style=&quot;white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Login credentials; user/role management; system configuration requests&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="8e-BX3Vytwpzsjvabv7P-7" edge="1" parent="1" source="process" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" width="160" x="0.076" as="geometry">
+            <Array as="points" />
+            <mxPoint x="250" y="430" as="sourcePoint" />
+            <mxPoint x="250" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8e-BX3Vytwpzsjvabv7P-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000, #919ea7);" value="&lt;span style=&quot;white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Login result; user/device overview; activity logs; system alerts&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="230" y="430" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
